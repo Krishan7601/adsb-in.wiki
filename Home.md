@@ -7,5 +7,11 @@ Graphical and textual display of live ADS-B In information. Data will be display
 ## System Components
 * 1090 MHz Antenna
 * USB SDR ADS-B Receiver
-* Local Database
-* Web Application
+* Raspberry Pi
+* Power Supply
+
+## Additional Links
+### Dump1090 Decoder
+* [dump1090 Repository](https://github.com/antirez/dump1090)
+* [Using dump1090 with Raspberry Pi](http://www.satsignal.eu/raspberry-pi/dump1090.html)
+
