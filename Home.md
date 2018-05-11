@@ -5,6 +5,7 @@ Graphical and textual display of live ADS-B In information. Data will be display
 * TIS-B (Traffic data)
 * FIS-B (Weather data)
 ## System Components
-* ADS-B Receiver 
+* 1090 MHz Antenna
+* USB SDR ADS-B Receiver
 * Local Database
 * Web Application
